@@ -1,15 +1,12 @@
-{% load static %}
-
-
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <title>Welcome</title>
-        <link rel="stylesheet" href="{% static 'welcome/style.css' %}">
-    </head>
-    <body>
+{% extends "welcome/layout.html" %}
+    {% block body %}
         <h1>Shopping List</h1>
-        
-        
-    </body>
-</html>
+            <p>My Tasks</p>
+                <ul>
+                    {% for task in tasks %}
+                        <li>{{ task }}</li>
+                    {% endfor %}
+                </ul>
+                <a href="{% url 'welcome/add.html'}">Add task</a>
+    {% endblock %}
+               
