@@ -17,7 +17,7 @@ def add(request):
             new_task = myform.changed_data["newtask"]
             list.append(new_task)
 
-        return render(request,"welcome./add.html",{
+        return render(request,"welcome/add.html",{
             "form": myform
         })
     
