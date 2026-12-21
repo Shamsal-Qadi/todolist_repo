@@ -1,7 +1,7 @@
 from django.shortcuts import render
 from django import forms
 
-list = ["play", "cook"]
+list = []
 
 class TaskForm(forms.Form):
     new_task = forms.CharField(label="Add Item")
